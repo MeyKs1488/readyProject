@@ -1,0 +1,327 @@
+* {
+  box-sizing: border-box; /* Тепер padding не розширює блоки */
+  margin: 0px;
+}
+
+.lilita-one-regular {
+  font-family: "Lilita One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.russo-one-regular {
+  font-family: "Russo One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html, body {
+  height: 100%;
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content {
+  flex: 1 0 auto;
+}
+
+body {
+  background-color: #060606;
+}
+
+p {
+  font-family: "Lilita One", sans-serif;
+  color: whitesmoke;
+  margin-top: 33px;
+}
+
+.fullP {
+  font-family: "Lilita One", sans-serif;
+  color: #1de03a;
+  font-size: large;
+}
+
+.mainDescription {
+  display: flex;
+  justify-content: center;
+  font-family: "Russo One", sans-serif;
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+.name {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.name>form {
+  margin: 0px;
+  width: 100%;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.button {
+  display: block;
+  margin: auto;
+  height: clamp(23px, 4vw, 35px);
+  width: clamp(110px, 19vw, 185px);
+  margin-top: 16px;
+  margin-bottom: 30px;
+  border: solid 5px #1de03a;
+  border-radius: 5px;
+  background-color: #1de03a;
+  color:white;
+  font-family: "Lilita One", sans-serif;
+}
+
+.p-input {
+  display: flex;
+  align-items: center;
+  align-self: center;
+  justify-content: center;
+  width: 100%;
+}
+
+
+.p-input > p {
+  background-color: black;
+  height: clamp(25px, 4vw, 35px);
+  width: clamp(20px, 3vw, 30px);
+  border: solid 4px #31c147;
+  border-bottom-left-radius: 7px;
+  border-top-left-radius: 7px;
+  border-right: none;
+  border-width: 1px;
+  font-size: clamp(15px, 2vw, 25px);
+  color: white;
+  font-family: "Lilita One", sans-serif;
+  display: flex;
+  align-items: center;   
+  justify-content: center;
+  margin-top: 0px;
+}
+
+.p-input > input {
+  outline: none;
+  color: white;
+  background-color: black;
+  border: solid 4px #31c147;
+  border-top-right-radius: 7px;
+  border-bottom-right-radius: 7px;
+  border-width: 1px;
+  border-left: none;
+  width: clamp(120px, 20vw, 200px);
+  height: clamp(25px, 4vw, 35px);
+  font-size: clamp(16px, 2vw, 23px);;
+  text-align: center;
+  font-family: "Lilita One", sans-serif;
+}
+
+.playerImg {
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.name > img {
+  max-width: 90%; /* Не дозволяє картинці бути ширшою за екран */
+  height: auto;   /* Зберігає пропорції */
+  margin-left: 25px;
+  margin-right: 25px;
+  margin-top: 35px;
+}
+
+.statsCountainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-auto-flow: dense; /* Вмикає режим "пакування пазлів" */
+  gap: 15px;
+  padding: 15px;
+}
+
+.statsCountainer > div {
+  background-color: rgb(11, 11, 11);
+  border-radius: 12px;
+  padding: 15px;
+  border: 1px solid #31c147;
+}
+
+.avg > .stat-item > .mini-icon {
+  object-fit: contain;
+  width: 100px;
+  height: 100px;
+}
+
+.profile {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+}
+
+.full, .detailInformation {
+  grid-column: span 1; /* Займає 2 колонки з 3-х */
+  display: flex;
+  flex-direction:column;
+  justify-content: center;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.stat-item > p {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  margin: 10px;
+}
+
+.mini-icon {
+  display: flex;
+  width: 24px;
+  height: 24px;
+  margin-top: 9px;;
+  margin-right: 5px;
+  margin-left: 4px;
+}
+
+.playerProfile, .playerClub {
+  display: flex;
+  align-items: center;
+}
+
+.ppp {
+  display: flex;
+  flex-direction: column;
+}
+
+.playerName, .playerTag, .clubName, .clubTag, .trophies, .clubTrophies {
+  display: block;
+  margin: 2px;
+}
+
+.playerImg, .clubImg, .boxImg {
+  display: flex;
+  justify-content:space-evenly;
+  height: 120px;
+}
+
+.box, .detailInformation, .brawlersStats, .staffing, .avg, .level{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.avg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  grid-column: 1 / -1;
+  margin-bottom: 15px;
+}
+
+.avgDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.avgDiv2 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin: 15px;
+}
+
+.avg-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 5px;
+  margin-left: 5px;
+}
+
+.avg-stat-item > p {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.avg-mini-icon {
+  height: 80px;
+  width: 80px;
+  object-fit: contain;
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.errorImg {
+  height: 300px;
+}
+
+.errorP {
+  font-size: clamp(24px, 5vw, 48px);
+  color: rgb(255, 26, 26);
+}
+
+/* footer {
+  display: flex;
+  flex-direction: column-reverse;
+  margin-bottom: 0px;
+  height: 140px;
+  width: 100%;
+  background-image: url("./assets/IMG_0905.PNG");
+} */
+
+@media (max-width: 600px) {
+  .start {
+    height: 0px;
+    width: 0px;
+  }
+}
+
+@media (max-width: 900px) {
+  .statsCountainer {
+    grid-template-columns: repeat(2, 1fr); /* 2 колонки */
+  }
+  .profile, .full, .detailInformation {
+    grid-column: span 2 !important; /* На весь екран */
+  }
+}
+
+@media (max-width: 600px) {
+  .statsCountainer {
+    grid-template-columns: 1fr; /* 1 колонка */
+  }
+  .statsCountainer > div {
+    grid-column: span 1 !important;
+  }
+  .playerProfile, .playerClub {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .errorImg {
+    height: 240px;
+  }
+}

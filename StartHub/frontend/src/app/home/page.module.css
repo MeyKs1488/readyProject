@@ -1,0 +1,360 @@
+/* 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); */
+
+body {
+    background-color: #0F172A;
+}
+
+.loading {
+    display: flex;
+    width: 100%;
+    height: 44vh;
+    justify-content: center;
+    align-items:end;
+}
+
+.loadingP {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+}
+
+.upPart {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: auto;
+}
+
+.avatar {
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    object-fit: cover; 
+    object-position: center;
+    margin: 5px;
+    border-radius: 100px;
+    flex-shrink: 0;
+}
+
+.notAvatar {
+    display: flex;
+    justify-content: center;
+    height: 40px;
+    width: 40px;
+    object-fit: cover; 
+    object-position: center;
+    margin: 5px;
+    border-radius: 100px;
+    flex-shrink: 0;
+    background-color: black;
+
+}
+
+.inputSearch {
+    height: 40px;
+    flex-shrink: 1;
+    border-radius: 10px;
+    margin-left: calc(15% - 40px);
+    margin-right: 15%;
+    width: 70%;
+    border: 1px solid #1E293B;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 10px;
+    background-color: #1E293B;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+    transition: all 0.3s ease;
+}
+
+.inputSearch:focus {
+    outline: none;
+}
+
+.inputSearch:hover {
+    border: 1px solid #4D94FF;
+    box-shadow: 0 0 2px #4D94FF;
+}
+
+.centerPart {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    width: 80%;
+    background-color: #1E293B;
+    margin: 0 auto;
+    flex-direction: column;
+    border: 2px solid #1E293B;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.datailSearch {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    width: 100%;
+    margin: 5px;
+    
+}
+
+.statusSearch input , .categorySearch input, .subCategorySearch input {
+    display: flex;
+    width: 18vw;
+    border: 1px solid #0F172A;
+    border-radius: 7px;
+    text-align: center;
+    background-color: #0F172A;
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+.statusSearch:hover input , .categorySearch:hover input, .subCategorySearch:hover input {
+    border: 1px solid #4D94FF;
+    box-shadow: 0 0 2px #4D94FF;
+}
+
+.statusSearch input:focus , .categorySearch input:focus, .subCategorySearch input:focus {
+    outline: none;
+}
+
+.listStatus, .categoryResults, .subCategoryResults {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: auto;
+    max-height: 390px;
+    width: 90%;
+    background-color: #1E293B;
+    color: white;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 5px;
+    border-radius: 10px;
+    flex-wrap: wrap;
+
+}
+
+.choose {
+    display: flex;
+    height: auto;
+    width: auto;
+    margin: 3px;
+    border: 1px solid #0F172A;
+    border-radius: 10px;
+    padding: 2px;
+    background-color: #0F172A;
+    transition: all 0.3s ease;
+}
+
+.choose:hover {
+    box-shadow: 0 0 2px #4D94FF;
+    border: 1px solid #4D94FF;
+    background-color: #4D94FF;
+}
+
+.dounPart {
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.post {
+    display: flex;
+    width: 98%;
+    height: auto;
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    background-color: #1E293B;
+    border-radius: 10px;
+    flex-direction: column;
+    margin: 0.25%;
+    white-space: normal; 
+    overflow: hidden;
+    transition: all 0.3s ease;
+    padding: 3px;
+}
+
+.post:hover {
+    box-shadow: 0 0 3px #4D94FF;
+    border: 1px solid #4D94FF;
+}
+
+.post a {
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+}
+
+.nameStatus {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nameAvatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.userAvatar {
+    height: 30px;
+    width: 30px;
+    display: flex;
+    border-radius: 100px;
+    padding: 2px;
+
+    object-fit: cover; 
+    object-position: center;
+}
+
+.name {
+    display: flex;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.status {
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 14px;
+    /* font-weight: 600; */
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    white-space: nowrap; 
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    margin: 1px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.contents {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.categoryDiv {
+    display: flex;
+    justify-content: center;
+    height: 1.5rem;
+    width: 100%;
+    padding: 0px;
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    white-space: nowrap; 
+    border-top: 1px solid rgba(77, 148, 255, 0.3);
+    border-bottom: 1px solid rgba(77, 148, 255, 0.3);
+}
+
+.category, .subCategory {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    padding: 4px 8px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+
+    color: #4D94FF;
+}
+
+.rating {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+    border-top: 2px solid #0F172A;
+    margin-top: 7px
+}
+
+.calculated, .notCalculated {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.likeIcon, .commentIcon, .saveIcon {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    object-fit: cover; 
+    object-position: center;
+    margin-right: 3px;
+}
+
+.calculatedSpan {
+    display: flex;
+}
+
+.calculatedDiv {
+    display: flex;
+    flex-direction: row;
+}
+
+.title {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600;
+}
+
+.configureSearchP {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600;
+}
+
+.loadingP {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+.loading {
+    display: flex;
+    width: 100%;
+    height: 44vh;
+    justify-content: center;
+    align-items:end;
+}
+
+.addPost {
+    width: 96vw;
+    /* margin: 0.25% */
+    height: 100px;
+    background-color: #1E293B;
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    border-radius: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.addPost:hover {
+    box-shadow: 0 0 3px #4D94FF;
+    border: 1px solid #4D94FF;
+    font-size: 45px;
+    color: #4D94FF;
+}

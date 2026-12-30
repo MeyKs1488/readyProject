@@ -1,0 +1,129 @@
+/* [project]/src/app/profile/login/page.module.css [app-client] (css) */
+body {
+  background-color: #0f172a;
+}
+
+.page-module__JqS6uq__screen {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 91%;
+  display: flex;
+}
+
+.page-module__JqS6uq__buttonBack {
+  text-align: start;
+  width: 100vw;
+}
+
+.page-module__JqS6uq__explanatoryText {
+  color: #f8fafc;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__JqS6uq__emailInside {
+  color: #4d94ff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.page-module__JqS6uq__imgContainer {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+  margin-top: 15vh;
+  margin-bottom: 2rem;
+  display: flex;
+}
+
+.page-module__JqS6uq__img {
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  display: flex;
+}
+
+.page-module__JqS6uq__imgContainerPassword {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+  margin-top: 5vh;
+  margin-bottom: 1rem;
+  display: flex;
+}
+
+.page-module__JqS6uq__error {
+  color: #ff3a3a;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__JqS6uq__backImg {
+  height: 18px;
+  margin: 10px;
+}
+
+.page-module__JqS6uq__form {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.page-module__JqS6uq__input {
+  text-align: center;
+  color: #f8fafc;
+  background-color: #1e293b;
+  border: 1px solid #1e293b;
+  border-radius: 6px;
+  outline: none;
+  width: 18rem;
+  height: 2rem;
+  margin: 1rem;
+  font-size: 18px;
+  font-weight: 400;
+  transition: all .3s;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__JqS6uq__input:hover {
+  border: 1px solid #4d94ff;
+  box-shadow: 0 0 2px #4d94ff;
+}
+
+.page-module__JqS6uq__button {
+  color: #fff;
+  background-color: #4d94ff;
+  border-radius: 16px;
+  width: 12rem;
+  height: 2rem;
+  font-weight: 600;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__JqS6uq__loadingP {
+  text-align: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__JqS6uq__loading {
+  justify-content: center;
+  align-items: end;
+  width: 100%;
+  height: 44vh;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_app_profile_login_page_module_d62e618a.css.map*/

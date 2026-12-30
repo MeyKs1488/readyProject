@@ -1,0 +1,44 @@
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;              /* Відступ між кнопками залежить від ширини екрана */
+    background-color: #0B1120;
+    padding: 2vh 2vw;      /* Падінг: 2% висоти та 2% ширини */
+}
+
+/* Базовий стиль для всіх кнопок */
+.navB {
+    background-color: transparent;
+    color: #94A3B8;
+    border: 0.1vw solid #1E293B; /* Тонка рамка, що адаптується */
+    padding: 1vh 1vw;        /* Висота і ширина кнопки в % від екрана */
+    border-radius: 0.8vh;        /* Скруглення кутів залежить від висоти */
+    font-size: 2vh;            /* ШРИФТ тепер теж адаптивний */
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Стиль для ОБРАНОЇ кнопки */
+.activeB {
+    background-color: #4D94FF;
+    color: white;
+    border: none;
+    padding: 1vh 3vw;
+    border-radius: 0.8vh;
+    font-size: 2vh;
+    cursor: pointer;
+    
+    /* ЗБІЛЬШЕННЯ */
+    transform: scale(1.1);       /* Краще залишити scale як є, це множник */
+    font-weight: bold;
+    box-shadow: 0 0 1.5vh rgba(77, 148, 255, 0.4); /* Сяйво адаптується */
+    transition: all 0.3s ease;
+}
+
+/* Ефект при наведенні */
+.navB:hover {
+    color: #F8FAFC;
+    border-color: #4D94FF;
+    box-shadow: 0 0 2px #4D94FF;
+}

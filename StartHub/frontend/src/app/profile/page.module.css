@@ -1,0 +1,528 @@
+body {
+    background-color: #0F172A;}
+
+.screenNotProfile {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+}
+
+.explanatoryTextNotProfile {
+    text-align: center;
+    margin-top: 30vh;
+    width: 50vw;
+    color: #F8FAFC;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.ButtonDivNotProfile {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.positionButtonNotProfile {
+    margin-top: 3rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.buttonNotProfile {
+    border-radius: 16px;
+    background-color: #4D94FF;
+    width: 16vw;
+    height: 5vh;
+    color:white;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+.buttonNotProfile:hover {
+    border: 1px solid #4D94FF;
+    box-shadow: 0 0 2px #4D94FF;
+    transform: scale(1.1);
+}
+
+.startHubNotProfile {
+    color: #4D94FF;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.textButtonNotProfile {
+    text-align: center;
+    color: #94A3B8;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+@media (max-width: 880px) {
+    .ButtonDivNotProfile {
+        flex-direction: column;
+    }
+    .buttonNotProfile {
+        font-size: 12px;
+        width: 75vw;
+    }
+    .explanatoryTextNotProfile {
+        width: 90vw;
+    }
+}
+
+:root {
+    --bg-dark: #0F172A;
+    --card-bg: #1E293B;
+    --border-color: #334155;
+    --accent-blue: #4D94FF;
+    --text-main: #F8FAFC;
+    --text-muted: #94A3B8;
+}
+
+.screen {
+    background-color: #0F172A;
+    color: #F8FAFC;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Центрує пости по горизонталі */
+    padding: 20px 0;    /* Прибираємо бокові падінги, щоб дати простір 98% */
+    margin: 0;
+}
+
+.contentWrapper {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- СЕКЦІЯ ПРОФІЛЮ --- */
+.partProfile {
+    background: var(--card-bg);
+    padding: 40px 20px;
+    border-bottom: 1px solid var(--border-color);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.topPart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contents {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.avatarImg {
+    width: 100px;
+    height: 100px;
+    border-radius: 16px;
+    object-fit: cover;
+    border: 2px solid var(--border-color);
+}
+
+.name {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0;
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+}
+
+.dateAndEmail {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-top: 5px;
+    text-align: center;
+}
+
+/* Кнопки під аватаром/іменем */
+.buttonPart {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.personalMessage, .setingsProfile {
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: none;
+}
+
+.personalMessage {
+    background-color: var(--accent-blue);
+    color: white;
+}
+
+.personalMessage:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 0 15px rgba(77, 148, 255, 0.3);
+}
+
+.setingsProfile {
+    background-color: transparent;
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+}
+
+.setingsProfile:hover {
+    background-color: var(--border-color);
+}
+
+/* --- СТАТИСТИКА --- */
+.partStatistic {
+    padding: 30px 20px;
+    background: var(--bg-dark);
+    border-bottom: 1px solid var(--border-color);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.statistic {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.statistic p {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    text-align: center;
+    margin: 0;
+    font-size: 14px;
+}
+
+/* --- ТАБИ (Перемикачі контенту) --- */
+.buttonTabs {
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    border-bottom: 1px solid var(--border-color);
+    width: 100%;
+    box-sizing: border-box;
+    justify-content: center;
+}
+
+.buttonTabs button {
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-weight: 700;
+    padding: 10px 0;
+    cursor: pointer;
+    position: relative;
+    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.activeTab {
+    color: var(--accent-blue) !important;
+}
+
+.activeTab::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: var(--accent-blue);
+    border-radius: 3px 3px 0 0;
+}
+
+.posts {
+    display: flex;
+    width: 98vw;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.myNameStatus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.myPosts {
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.post {
+    display: flex;
+    width: 94vw;
+    height: auto;
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    background-color: #1E293B;
+    border-radius: 10px;
+    flex-direction: column;
+    margin: 0.25%;
+    white-space: normal; 
+    overflow: hidden;
+    transition: all 0.3s ease;
+    padding: 3px;
+}
+
+.post:hover {
+    box-shadow: 0 0 3px #4D94FF;
+    border: 1px solid #4D94FF;
+}
+
+.post a {
+    text-decoration: none;
+    color: inherit;
+    width: 100%;
+}
+
+.nameStatus {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.nameAvatar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.userAvatar {
+    height: 30px;
+    width: 30px;
+    display: flex;
+    border-radius: 100px;
+    padding: 2px;
+
+    object-fit: cover; 
+    object-position: center;
+}
+
+.name {
+    display: flex;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+    margin-left: 2px;
+}
+
+.nameChange {
+    display: flex;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+    /* margin-left: 2px;SS */
+    font-size: 28px;
+    /* font-weight: 800; */
+    text-align: center;
+}
+
+.buttonAccept {
+    background-color: #4D94FF;
+    border-radius: 10px;
+    border: 1px solid #4D94FF;
+    padding: 12px 24px;
+    /* font-family: "Montserrat", sans-serif !important; */
+    font-weight: 700;
+}
+
+.status {
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 14px;
+    /* font-weight: 600; */
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    white-space: nowrap; 
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    margin: 1px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.myStatus {
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    padding: 4px 8px;
+    border-radius: 20px;
+    font-size: 14px;
+    /* font-weight: 600; */
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    
+    white-space: nowrap; 
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    margin: 1px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.contents {
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.categoryDiv {
+    display: flex;
+    justify-content: center;
+    height: 1.5rem;
+    width: 100%;
+    padding: 0px;
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    white-space: nowrap; 
+    border-top: 1px solid rgba(77, 148, 255, 0.3);
+    border-bottom: 1px solid rgba(77, 148, 255, 0.3);
+}
+
+.category, .subCategory {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    padding: 4px 8px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+    color: #4D94FF;
+}
+
+.rating {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    width: 100%;
+    border-top: 2px solid #0F172A;
+    margin-top: 7px
+}
+
+.calculated, .notCalculated {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    align-items: center;
+    justify-content: center;
+    margin: 5px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+}
+
+.likeIcon, .commentIcon, .saveIcon {
+    display: flex;
+    height: 30px;
+    width: 30px;
+    object-fit: cover; 
+    object-position: center;
+    margin-right: 3px;
+}
+
+.calculatedSpan {
+    display: flex;
+}
+
+.calculatedDiv {
+    display: flex;
+    flex-direction: row;
+}
+
+.title {
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600;
+}
+
+.addPost {
+    width: 94vw;
+    height: 100px;
+    background-color: #1E293B;
+    border: 1px solid rgba(77, 148, 255, 0.3);
+    border-radius: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    transition: all 0.3s ease;
+    color: white;
+}
+
+.addPost:hover {
+    box-shadow: 0 0 3px #4D94FF;
+    border: 1px solid #4D94FF;
+    font-size: 45px;
+    color: #4D94FF;
+}
+
+/* --- АДАПТИВНІСТЬ --- */
+@media (max-width: 768px) {
+    .partProfile {
+        padding: 30px 15px;
+    }
+
+    .topPart {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .contents {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .statistic {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .buttonPart {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .buttonTabs {
+        gap: 15px;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .statistic {
+        grid-template-columns: 1fr;
+    }
+}

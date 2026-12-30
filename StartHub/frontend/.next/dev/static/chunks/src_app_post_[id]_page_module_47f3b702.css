@@ -1,0 +1,297 @@
+/* [project]/src/app/post/[id]/page.module.css [app-client] (css) */
+body {
+  background-color: #0f172a;
+}
+
+.page-module__eR0Qua__avatarName {
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  padding: 3px;
+  display: flex;
+}
+
+.page-module__eR0Qua__avatar {
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100px;
+  width: 40px;
+  height: 40px;
+  margin-right: 5px;
+  display: flex;
+}
+
+.page-module__eR0Qua__name {
+  font-weight: 600;
+  display: flex;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__nameDate {
+  justify-content: space-between;
+  align-items: center;
+  margin: 5px;
+  display: flex;
+}
+
+.page-module__eR0Qua__configure {
+  color: #4d94ff;
+  white-space: nowrap;
+  background-color: #4d94ff26;
+  border-top: 1px solid #4d94ff4d;
+  border-bottom: 1px solid #4d94ff4d;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 4px 8px;
+  font-size: 16px;
+  font-weight: 500;
+  display: flex;
+  box-shadow: 0 0 1px #4d94ff;
+  font-family: Montserrat, sans-serif !important;
+}
+
+@media (max-width: 768px) {
+  .page-module__eR0Qua__configure {
+    color: #4d94ff;
+    white-space: nowrap;
+    background-color: #4d94ff26;
+    border-top: 1px solid #4d94ff4d;
+    border-bottom: 1px solid #4d94ff4d;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 3px;
+    padding: 4px 8px;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    box-shadow: 0 0 1px #4d94ff;
+    font-family: Montserrat, sans-serif !important;
+  }
+
+  .page-module__eR0Qua__nameDate {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+.page-module__eR0Qua__main {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 4px;
+  display: flex;
+}
+
+.page-module__eR0Qua__title {
+  word-break: break-all;
+  color: #f8fafc;
+  white-space: pre-wrap;
+  width: 100%;
+  height: auto;
+  font-size: 24px;
+  font-weight: 600;
+  display: flex;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__content {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  color: #94a3b8;
+  width: 100%;
+  height: auto;
+  padding: 5px;
+  font-family: Inter, sans-serif;
+  font-size: 16px;
+  display: flex;
+}
+
+.page-module__eR0Qua__content p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+  display: block;
+}
+
+.page-module__eR0Qua__statistics {
+  white-space: nowrap;
+  color: #4d94ff;
+  background-color: #4d94ff26;
+  border-top: 1px solid #4d94ff4d;
+  border-bottom: 1px solid #4d94ff4d;
+  border-right: 1px solid #4d94ff4d;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+  justify-content: start;
+  align-items: center;
+  width: 200px;
+  font-weight: 500;
+  display: flex;
+  box-shadow: 0 0 2px #4d94ff;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__measured {
+  flex-direction: row;
+  align-items: center;
+  width: auto;
+  display: flex;
+}
+
+.page-module__eR0Qua__measuredButton {
+  flex-direction: row;
+  align-items: center;
+  margin: 7px;
+  display: flex;
+}
+
+.page-module__eR0Qua__notMeasured {
+  flex-direction: row;
+  align-items: center;
+  display: flex;
+}
+
+.page-module__eR0Qua__likeIcon, .page-module__eR0Qua__commentIcon, .page-module__eR0Qua__saveIcon {
+  width: 36px;
+  margin: 5px;
+}
+
+.page-module__eR0Qua__countText {
+  font-weight: 500;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__commentCreate {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.page-module__eR0Qua__inputComment {
+  white-space: pre-wrap;
+  resize: vertical;
+  overflow-wrap: break-word;
+  resize: none;
+  background-color: #1e293b;
+  border: 1px solid #1e293b;
+  border-radius: 10px;
+  outline: none;
+  flex-shrink: 1;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  height: auto;
+  margin-top: 1rem;
+  margin-bottom: 10px;
+  padding: 10px;
+  font-weight: 400;
+  display: flex;
+  overflow: hidden;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__button {
+  color: #fff;
+  cursor: pointer;
+  border: 1pz solid #0f172a;
+  background-color: #4d94ff;
+  border-radius: 16px;
+  width: 16vw;
+  height: 5vh;
+  margin-bottom: 1rem;
+  font-size: 18px;
+  font-weight: 400;
+  transition: all .3s;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__button:hover {
+  border: 1pz solid #4d94ff;
+  box-shadow: 0 0 4px #4d94ff;
+}
+
+.page-module__eR0Qua__notAccountStatistic, .page-module__eR0Qua__commentMessageError {
+  color: #ff3a3a;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__commentMessage {
+  color: #4d94ff;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__commentsSection {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+
+.page-module__eR0Qua__commentItem {
+  background-color: #1e293b;
+  border: 1px solid #4d94ff4d;
+  border-radius: 0 10px 10px;
+  flex-direction: column;
+  justify-content: start;
+  width: 90%;
+  height: auto;
+  margin: 5px;
+  padding: 5px;
+  display: flex;
+  box-shadow: 0 0 2px #4d94ff;
+}
+
+.page-module__eR0Qua__commentNameDate {
+  justify-content: space-between;
+  width: 100%;
+  display: flex;
+}
+
+.page-module__eR0Qua__commentAvatar {
+  object-fit: cover;
+  object-position: center;
+  border-radius: 100px;
+  width: 30px;
+  height: 30px;
+  margin-right: 3px;
+  display: flex;
+}
+
+.page-module__eR0Qua__commentText {
+  font-family: Inter, sans-serif;
+}
+
+.page-module__eR0Qua__commentUser {
+  font-weight: 600;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__loadingP {
+  text-align: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 400;
+  font-family: Montserrat, sans-serif !important;
+}
+
+.page-module__eR0Qua__loading {
+  justify-content: center;
+  align-items: end;
+  width: 100%;
+  height: 44vh;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_app_post_%5Bid%5D_page_module_47f3b702.css.map*/

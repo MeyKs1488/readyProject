@@ -1,0 +1,204 @@
+body {
+    background-color: #0F172A;
+}
+
+
+.avatar {
+    display: flex;
+    height: 40px;
+    width: 40px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 100px;
+    margin-right: 5px;
+}
+
+.name {
+    display: flex;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600;
+}
+
+.nameDate {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin: 5px;
+}
+
+.datailSearch {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-direction: row;
+    font-size: 16px;
+    padding: 4px 8px;
+    color: #4D94FF; 
+    background-color: rgba(77, 148, 255, 0.15);
+    white-space: nowrap; 
+    border-top: 1px solid rgba(77, 148, 255, 0.3);
+    border-bottom: 1px solid rgba(77, 148, 255, 0.3);
+    box-shadow: 0 0 1px #4D94FF;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 500;
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+
+
+.statusSearch input , .categorySearch input, .subCategorySearch input {
+    display: flex;
+    width: 18vw;
+    border: 1px solid #1E293B;
+    border-radius: 7px;
+    text-align: center;
+    /* background-color: #0F172A; */
+    transition: all 0.3s ease;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+    width: 30vw;
+}
+
+.statusSearch:hover input , .categorySearch:hover input, .subCategorySearch:hover input {
+    border: 1px solid #4D94FF;
+    box-shadow: 0 0 2px #4D94FF;
+}
+
+.statusSearch input:focus , .categorySearch input:focus, .subCategorySearch input:focus {
+    outline: none;
+}
+
+.listStatus, .categoryResults, .subCategoryResults {
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: auto;
+    max-height: 390px;
+    width: 90%;
+    background-color: #1E293B;
+    color: white;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 5px;
+    border-radius: 10px;
+    flex-wrap: wrap;
+
+}
+
+.choose {
+    display: flex;
+    height: auto;
+    width: auto;
+    margin: 3px;
+    border: 1px solid #0F172A;
+    border-radius: 10px;
+    padding: 2px;
+    background-color: #0F172A;
+    transition: all 0.3s ease;
+}
+
+.choose:hover {
+    box-shadow: 0 0 2px #4D94FF;
+    border: 1px solid #4D94FF;
+    background-color: #4D94FF;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 4px;
+    width: 98vw;
+}
+
+.titleInput {
+    overflow: hidden;
+    resize: none;
+    min-height: 40px;
+    width: 90vw;
+    background-color: #1E293B;
+    border-radius: 10px;
+    border: 1px solid #1E293B;
+    padding: 5px;
+    white-space: pre-wrap;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 600;
+    text-align: start;
+    transition: all 0.3s ease;
+}
+
+.contentInput {
+    overflow: hidden;
+    resize: none;
+    min-height: 40px;
+    width: 90vw;
+    background-color: #1E293B;
+    border-radius: 10px;
+    border: 1px solid #1E293B;
+    padding: 5px;
+    white-space: pre-wrap;
+    font-family: "Inter", sans-serif;
+    text-align: start;
+    transition: all 0.3s ease;
+}
+
+.contentInput:focus, .titleInput:focus {
+    outline: none;
+    box-shadow: 0 0 2px #4D94FF;
+    border: 1px solid #4D94FF;
+}
+
+.contentInput:hover, .titleInput:hover {
+    background-color: #242e3f;
+}
+
+.buttonCreate {
+    border-radius: 16px;
+    background-color: #4D94FF;
+    width: 16vw;
+    height: 5vh;
+    color:white;
+    margin-top: 1rem;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    font-size: 18px;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+.buttonCreate:hover {
+    border: 1px solid #4D94FF;
+    box-shadow: 0 0 3px #4D94FF;
+
+}
+
+.loadingP {
+    text-align: center;
+    font-size: 18px;
+    color: white;
+    font-family: "Montserrat", sans-serif !important;
+    font-weight: 400;
+}
+
+.loading {
+    display: flex;
+    width: 100%;
+    height: 44vh;
+    justify-content: center;
+    align-items:end;
+}
+
+
+
+
+@media (max-width: 768px) {
+    .datailSearch {
+        flex-direction: column;
+    }
+
+    .statusSearch input , .categorySearch input, .subCategorySearch input {
+        width: 55vw;
+    }
+}

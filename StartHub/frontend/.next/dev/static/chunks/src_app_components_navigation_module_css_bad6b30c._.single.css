@@ -1,0 +1,42 @@
+/* [project]/src/app/components/navigation.module.css [app-client] (css) */
+.navigation-module__hb2YDa__nav {
+  background-color: #0b1120;
+  justify-content: center;
+  align-items: center;
+  gap: 3vw;
+  padding: 2vh 2vw;
+  display: flex;
+}
+
+.navigation-module__hb2YDa__navB {
+  color: #94a3b8;
+  cursor: pointer;
+  background-color: #0000;
+  border: .1vw solid #1e293b;
+  border-radius: .8vh;
+  padding: 1vh 1vw;
+  font-size: 2vh;
+  transition: all .3s;
+}
+
+.navigation-module__hb2YDa__activeB {
+  color: #fff;
+  cursor: pointer;
+  background-color: #4d94ff;
+  border: none;
+  border-radius: .8vh;
+  padding: 1vh 3vw;
+  font-size: 2vh;
+  font-weight: bold;
+  transition: all .3s;
+  transform: scale(1.1);
+  box-shadow: 0 0 1.5vh #4d94ff66;
+}
+
+.navigation-module__hb2YDa__navB:hover {
+  color: #f8fafc;
+  border-color: #4d94ff;
+  box-shadow: 0 0 2px #4d94ff;
+}
+
+/*# sourceMappingURL=src_app_components_navigation_module_css_bad6b30c._.single.css.map*/

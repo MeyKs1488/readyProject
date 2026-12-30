@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/src/app/title/page.module.css [app-client] (css module)"],"sourcesContent":["__turbopack_context__.v({\n});\n"],"names":[],"mappings":"AAAA;AACA"}},
+    {"offset": {"line": 9, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/taras/OneDrive/Desktop/StartHub/frontend/src/app/title/page.jsx"],"sourcesContent":["'use client'\r\n\r\nimport styles from './page.module.css'\r\nimport { useState, useEffect } from 'react'\r\nimport Link from 'next/link'\r\nimport { useRouter } from 'next/navigation';\r\nimport { useImmer } from 'use-immer'\r\n\r\nexport default function Page() {\r\n    return (<>\r\n    <div className=\"screen\">\r\n        <p>title</p>\r\n    </div>\r\n    </>)\r\n}"],"names":[],"mappings":";;;;;AAEA;AACA;AACA;AACA;AALA;;;;;;;AAQe,SAAS;IACpB,qBAAQ;kBACR,cAAA,6LAAC;YAAI,WAAU;sBACX,cAAA,6LAAC;0BAAE;;;;;;;;;;;;AAGX;KANwB"}}]
+}

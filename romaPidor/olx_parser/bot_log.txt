@@ -1,0 +1,59 @@
+2026-01-05 22:34:42,950 - INFO - ====== WebDriver manager ======
+2026-01-05 22:34:46,264 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:34:47,821 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:34:49,134 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:34:51,614 - INFO - WebDriver version 143.0.7499.169 selected
+2026-01-05 22:34:51,652 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.169/win32/chromedriver-win32.zip
+2026-01-05 22:34:51,661 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/143.0.7499.169/win32/chromedriver-win32.zip
+2026-01-05 22:34:52,957 - INFO - Driver downloading response is 200
+2026-01-05 22:34:54,082 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:34:55,631 - INFO - Driver has been saved in cache [C:\Users\taras\.wdm\drivers\chromedriver\win64\143.0.7499.169]
+2026-01-05 22:40:52,539 - INFO - ====== WebDriver manager ======
+2026-01-05 22:40:56,218 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:40:58,254 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:41:00,134 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\143.0.7499.169\chromedriver-win32/chromedriver.exe] found in cache
+2026-01-05 22:43:18,511 - INFO - ====== WebDriver manager ======
+2026-01-05 22:43:22,344 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:43:24,065 - INFO - Get LATEST chromedriver version for google-chrome
+2026-01-05 22:43:25,709 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\143.0.7499.169\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:14:03,885 - INFO - ====== WebDriver manager ======
+2026-03-28 20:14:07,372 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:14:09,097 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:14:11,154 - INFO - There is no [win64] chromedriver "146.0.7680.165" for browser google-chrome "146.0.7680" in cache
+2026-03-28 20:14:11,155 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:14:14,848 - INFO - WebDriver version 146.0.7680.165 selected
+2026-03-28 20:14:14,864 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-03-28 20:14:14,936 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/146.0.7680.165/win32/chromedriver-win32.zip
+2026-03-28 20:14:16,908 - INFO - Driver downloading response is 200
+2026-03-28 20:14:17,855 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:14:21,043 - INFO - Driver has been saved in cache [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165]
+2026-03-28 20:14:39,295 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/65f486aad927317c43e704c1eb64fee1
+2026-03-28 20:14:43,907 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50370): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/65f486aad927317c43e704c1eb64fee1
+2026-03-28 20:14:48,424 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=50370): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/65f486aad927317c43e704c1eb64fee1
+2026-03-28 20:21:47,185 - INFO - ====== WebDriver manager ======
+2026-03-28 20:21:49,500 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:21:50,662 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:21:51,808 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:24:23,418 - INFO - ====== WebDriver manager ======
+2026-03-28 20:24:25,736 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:24:27,106 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:24:28,300 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:25:32,346 - INFO - ====== WebDriver manager ======
+2026-03-28 20:25:34,437 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:25:35,574 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:25:36,689 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:31:28,418 - INFO - ====== WebDriver manager ======
+2026-03-28 20:31:30,749 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:31:31,889 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:31:33,071 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:34:32,760 - INFO - ====== WebDriver manager ======
+2026-03-28 20:34:35,056 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:34:36,203 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:34:37,418 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
+2026-03-28 20:34:52,056 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/c059541cb98e8de70d3d7b15009dc28f
+2026-03-28 20:34:56,134 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51002): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c059541cb98e8de70d3d7b15009dc28f
+2026-03-28 20:35:00,224 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=51002): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it")': /session/c059541cb98e8de70d3d7b15009dc28f
+2026-03-28 20:35:17,666 - INFO - ====== WebDriver manager ======
+2026-03-28 20:35:19,758 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:35:20,873 - INFO - Get LATEST chromedriver version for google-chrome
+2026-03-28 20:35:22,011 - INFO - Driver [C:\Users\taras\.wdm\drivers\chromedriver\win64\146.0.7680.165\chromedriver-win32/chromedriver.exe] found in cache
